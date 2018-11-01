@@ -19,6 +19,7 @@ If you wish to run Kodax with a different configuration name, change the argumen
 
 ### Token
 This is your bot's token from the Discord developers page.
+If you don't already have a bot token to use, follow the steps [here](https://github.com/KodaxBot/Kodax/wiki/Creating-your-bot).
 
 ### Locale
 This is the language Kodax will use for its messages.
